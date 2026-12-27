@@ -8,9 +8,9 @@ Plano de estudos para concurso público que funciona **sem internet**. Você col
 
 Salve o arquivo `edital-em-dia.html` e abra com dois cliques, no Chrome ou no Edge.
 
-[![Demonstração: colar o edital, excluir fins de semana, mudar horários e marcar viagem](imagens/demonstracao.gif)](imagens/demonstracao.mp4)
+https://github.com/user-attachments/assets/06173bd6-6ec4-48ff-b605-41725fdd2904
 
-[Assistir ao vídeo completo (2min26, com legendas)](imagens/demonstracao.mp4)
+O vídeo tem 2min26, com legendas e sem narração. [Baixar em qualidade maior](https://github.com/kelvinxd/edital-em-dia/raw/main/imagens/demonstracao.mp4)
 
 ## Como usar
 
