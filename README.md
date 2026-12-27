@@ -66,7 +66,7 @@ Ficam só no navegador do seu computador. Nada é enviado para lugar nenhum.
 
 Baixe e use à vontade nos seus estudos.
 
-Este repositório é só para download: não recebe contribuições, pedidos de alteração nem relatos de problema. O código não tem licença aberta. Para publicar ou vender uma versão modificada, peça autorização ao autor.
+Este repositório é só para download e não recebe alterações de terceiros. O código não tem licença aberta. Para publicar ou vender uma versão modificada, peça autorização ao autor.
 
 As fontes embutidas, Gabarito e Hanken Grotesk, têm licença própria (SIL Open Font License 1.1), disponível em [`codigo/fontes`](codigo/fontes).
 
